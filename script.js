@@ -29,5 +29,38 @@ butto.addEventListener("click", () => {
     })
 
 
+let size1 = document.querySelector("#btn-size-1")
+let size2 = document.querySelector("#btn-size-2")
+let size3 = document.querySelector("#btn-size-3")
+
+
+size1.addEventListener("click", () => {
+    text.classList.add("size1");
+    text.classList.remove("size2");
+    text.classList.remove("size3");
+
+     console.log("the size is 1")
+
+})
+
+size2.addEventListener("click", () => {
+    text.classList.add("size2");
+    text.classList.remove("size1");
+    text.classList.remove("size3");
+
+    console.log("the size is 2")
+
+})
+
+size3.addEventListener("click", () => {
+    text.classList.add("size3");
+    text.classList.remove("size1");
+     text.classList.remove("size2");
+
+    console.log("the size is 3")
+
+})
+
+
 
 
