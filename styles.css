@@ -1,3 +1,11 @@
+@font-face {
+    font-family: 'Minecraft';
+    src: url('MinecraftRegular-Bmg3') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+
 body{
     background-color: burlywood;
 }
@@ -26,10 +34,6 @@ body{
     border-color: transparent;
     position: absolute;
     font-family: "Minecraft";
-
-
-    font-family: 'Minecraft';
-    src: url('MinecraftRegular-Bmg3') format('otf');
 
     width: 470px;
     height: 600px;
