@@ -20,12 +20,12 @@ butto.addEventListener("click", () => {
 })
 
        window.onload = function() {
-        if (sessionStorage.getItem("autosave"))
-            text.value = sessionStorage.getItem("autosave");
+        if (localStorage.getItem("autosave"))
+            text.value = localStorage.getItem("autosave");
     }
 
     text.addEventListener("keyup", function() {
-        sessionStorage.setItem("autosave", text.value);
+        localStorage.setItem("autosave", text.value);
     })
 
 
