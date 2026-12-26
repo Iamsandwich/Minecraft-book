@@ -133,35 +133,38 @@ body{
 
 #bg1{
     object-fit: cover;
-    height: 100%;
-     width: 100%;
+    width: 150vw;
+      height: 150vh;
+    
+
 }
 #bg2 {
     -webkit-animation-delay: -5s;
     object-fit: cover;
-    height: 100%;
-    width: 100%;
+     width: 150vw;
+       height: 150vh;
 }
 
 #bg3 {
     -webkit-animation-delay: -4s;
     object-fit: cover;
-    height: 100%;
-     width: 100%;
+    width: 150vw;
+      height: 150vh;
+  
 }
 
 #bg4 {
     -webkit-animation-delay: -3s;
     object-fit: cover;
-    height: 100%;
-     width: 100%;
+     width: 150vw;
+       height: 150vh;
+
 }
 
 #bg5 {
     -webkit-animation-delay: -2s;
     object-fit:cover;
-    height: 100%;
-     width: 100%;
+     width: 150vw;
+     height: 150vh;
 }
-
 
