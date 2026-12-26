@@ -24,6 +24,16 @@ body{
 .title{
     text-align: center;
     font-family: 'minecraft';
+    color: white;
+    text-shadow: 1px 3px rgb(0, 0, 0);
+    background-color: rgb(97, 101, 101);
+    border-style:outset;
+    min-width: 700px;
+    max-width: 50%;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 3vh;
+    margin-bottom: 3vh;
 
 }
 
@@ -75,8 +85,83 @@ body{
 }
 
 #btn-size-1, #btn-size-2, #btn-size-3{
-
+    color: white;
     position: relative;
     margin-top: 0px;
     margin-left: 0px;
+    text-shadow: 1px 2px black;
+    background-color: rgb(97, 101, 101);
+    font-size: 1.5em;;
 }
+
+
+
+
+
+
+
+
+.fadein img {
+    position:absolute;
+    top:0;
+    -webkit-animation-name: fade;
+    -webkit-animation-iteration-count: infinite;
+    -webkit-animation-duration: 50s;
+    animation-name: fade;
+    animation-iteration-count: infinite;
+    animation-duration: 50s;
+    z-index: -2;
+    
+  
+    
+}
+
+@-webkit-keyframes fade {
+    0% {opacity: 0;}
+    20% {opacity: 1;}
+    33% {opacity: 1;}
+    53% {opacity: 0;}
+    100% {opacity: 0;}
+}
+@keyframes fade {
+    0% {opacity: 0;}
+    20% {opacity: 1;}
+    33% {opacity: 1;}
+    53% {opacity: 0;}
+    100% {opacity: 0;}
+}
+
+#bg1{
+    object-fit: cover;
+    height: 100%;
+     width: 100%;
+}
+#bg2 {
+    -webkit-animation-delay: -5s;
+    object-fit: cover;
+    height: 100%;
+    width: 100%;
+}
+
+#bg3 {
+    -webkit-animation-delay: -4s;
+    object-fit: cover;
+    height: 100%;
+     width: 100%;
+}
+
+#bg4 {
+    -webkit-animation-delay: -3s;
+    object-fit: cover;
+    height: 100%;
+     width: 100%;
+}
+
+#bg5 {
+    -webkit-animation-delay: -2s;
+    object-fit:cover;
+    height: 100%;
+     width: 100%;
+}
+
+
