@@ -135,18 +135,19 @@ body{
     object-fit: cover;
     width: 150vw;
       height: 150vh;
+       -webkit-animation-delay: -0s;
     
 
 }
 #bg2 {
-    -webkit-animation-delay: -5s;
+    -webkit-animation-delay: -200s;
     object-fit: cover;
      width: 150vw;
        height: 150vh;
 }
 
 #bg3 {
-    -webkit-animation-delay: -4s;
+    -webkit-animation-delay: -150s;
     object-fit: cover;
     width: 150vw;
       height: 150vh;
@@ -154,7 +155,7 @@ body{
 }
 
 #bg4 {
-    -webkit-animation-delay: -3s;
+    -webkit-animation-delay: -100s;
     object-fit: cover;
      width: 150vw;
        height: 150vh;
@@ -162,7 +163,7 @@ body{
 }
 
 #bg5 {
-    -webkit-animation-delay: -2s;
+    -webkit-animation-delay: -50s;
     object-fit:cover;
      width: 150vw;
      height: 150vh;
